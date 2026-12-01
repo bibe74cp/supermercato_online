@@ -1,0 +1,108 @@
+id_prodotto|nome|categoria
+1|Cornetti|Pane e prodotti da forno
+2|Brioche|Pane e prodotti da forno
+3|Cappuccino|Bevande
+4|Pane tostato|Pane e prodotti da forno
+5|Marmellata|Dolci e snack
+6|Caffè espresso|Bevande
+7|Spremuta d'arancia|Bevande
+8|Mele Golden 1 kg|Frutta e verdura
+9|Banane 1 kg|Frutta e verdura
+10|Arance da tavola 1 kg|Frutta e verdura
+11|Limoni 500 g|Frutta e verdura
+12|Pomodori ciliegino 500 g|Frutta e verdura
+13|Zucchine 1 kg|Frutta e verdura
+14|Carote 1 kg|Frutta e verdura
+15|Patate 2 kg|Frutta e verdura
+16|Insalata mista 250 g|Frutta e verdura
+17|Fragole 500 g|Frutta e verdura
+18|Latte intero UHT 1 L|Latticini e uova
+19|Latte parzialmente scremato 1 L|Latticini e uova
+20|Yogurt bianco 2x125 g|Latticini e uova
+21|Mozzarella di vaccina 125 g|Latticini e uova
+22|Parmigiano Reggiano 200 g|Latticini e uova
+23|Burro 250 g|Latticini e uova
+24|Mascarpone 250 g|Latticini e uova
+25|Ricotta 250 g|Latticini e uova
+26|Uova fresche 6 pezzi|Latticini e uova
+27|Grana Padano grattugiato 100 g|Latticini e uova
+28|Petto di pollo 500 g|Carne e pesce
+29|Macinato di manzo 400 g|Carne e pesce
+30|Salsiccia 500 g|Carne e pesce
+31|Prosciutto cotto 100 g|Carne e pesce
+32|Prosciutto crudo 100 g|Carne e pesce
+33|Salmone affumicato 100 g|Carne e pesce
+34|Tonno all'olio d'oliva 3x80 g|Carne e pesce
+35|Bresaola 80 g|Carne e pesce
+36|Filetti di merluzzo surgelati 400 g|Surgelati e gelati
+37|Wurstel 250 g|Carne e pesce
+38|Pane casereccio 500 g|Pane e prodotti da forno
+39|Grissini 250 g|Pane e prodotti da forno
+40|Fette biscottate 315 g|Pane e prodotti da forno
+41|Crackers 500 g|Pane e prodotti da forno
+42|Frollini 350 g|Pane e prodotti da forno
+43|Cornetti confezionati 6 pezzi|Pane e prodotti da forno
+44|Taralli pugliesi 250 g|Pane e prodotti da forno
+45|Pangrattato 400 g|Pane e prodotti da forno
+46|Piadine 3 pezzi|Pane e prodotti da forno
+47|Pan carré 400 g|Pane e prodotti da forno
+48|Spaghetti n.5 500 g|Pasta, riso e cereali
+49|Penne rigate 500 g|Pasta, riso e cereali
+50|Fusilli 500 g|Pasta, riso e cereali
+51|Riso Carnaroli 1 kg|Pasta, riso e cereali
+52|Riso basmati 500 g|Pasta, riso e cereali
+53|Farina 00 1 kg|Pasta, riso e cereali
+54|Cereali integrali 375 g|Pasta, riso e cereali
+55|Muesli 500 g|Pasta, riso e cereali
+56|Polenta istantanea 500 g|Pasta, riso e cereali
+57|Gnocchi di patate 500 g|Pasta, riso e cereali
+58|Passata di pomodoro 700 g|Conserve e condimenti
+59|Pelati 400 g|Conserve e condimenti
+60|Olio extravergine d'oliva 1 L|Conserve e condimenti
+61|Olio di semi di girasole 1 L|Conserve e condimenti
+62|Aceto balsamico di Modena 250 ml|Conserve e condimenti
+63|Sale fino 1 kg|Conserve e condimenti
+64|Pesto alla genovese 190 g|Conserve e condimenti
+65|Fagioli cannellini 400 g|Conserve e condimenti
+66|Ceci 400 g|Conserve e condimenti
+67|Mais dolce 3x140 g|Conserve e condimenti
+68|Acqua naturale 6x1,5 L|Bevande
+69|Acqua frizzante 6x1,5 L|Bevande
+70|Cola 1,5 L|Bevande
+71|Aranciata 1,5 L|Bevande
+72|Succo di frutta ACE 1 L|Bevande
+73|Birra lager 6x33 cl|Bevande
+74|Chianti 75 cl|Bevande
+75|Pinot Grigio 75 cl|Bevande
+76|Caffè in grani 1 kg|Bevande
+77|Tè verde 20 filtri|Bevande
+78|Pizza margherita surgelata 350 g|Surgelati e gelati
+79|Piselli surgelati 450 g|Surgelati e gelati
+80|Minestrone surgelato 600 g|Surgelati e gelati
+81|Patatine fritte surgelate 750 g|Surgelati e gelati
+82|Gelato alla vaniglia 500 ml|Surgelati e gelati
+83|Gelato al cioccolato 500 ml|Surgelati e gelati
+84|Bastoncini di pesce 300 g|Surgelati e gelati
+85|Spinaci surgelati 450 g|Surgelati e gelati
+86|Lasagne surgelate 400 g|Surgelati e gelati
+87|Ghiaccioli 6 pezzi|Surgelati e gelati
+88|Cioccolato al latte 100 g|Dolci e snack
+89|Cioccolato fondente 70% 100 g|Dolci e snack
+90|Crema alle nocciole 400 g|Dolci e snack
+91|Merendine al cioccolato 10 pezzi|Dolci e snack
+92|Patatine classiche 150 g|Dolci e snack
+93|Noccioline 200 g|Dolci e snack
+94|Barrette ai cereali 6 pezzi|Dolci e snack
+95|Marmellata di albicocche 350 g|Dolci e snack
+96|Miele millefiori 400 g|Dolci e snack
+97|Caramelle gommose 175 g|Dolci e snack
+98|Carta igienica 12 rotoli|Casa e igiene
+99|Carta da cucina 4 rotoli|Casa e igiene
+100|Detersivo piatti 750 ml|Casa e igiene
+101|Detersivo lavatrice 1,5 L|Casa e igiene
+102|Ammorbidente 1,5 L|Casa e igiene
+103|Sapone liquido mani 300 ml|Casa e igiene
+104|Shampoo 250 ml|Casa e igiene
+105|Dentifricio 75 ml|Casa e igiene
+106|Spugne cucina 3 pezzi|Casa e igiene
+107|Sacchi spazzatura 20 pezzi|Casa e igiene

@@ -1,0 +1,76 @@
+USE master;
+GO
+
+DROP DATABASE IF EXISTS [supermercato_online];
+GO
+
+CREATE DATABASE [supermercato_online]
+ CONTAINMENT = NONE
+ ON  PRIMARY 
+( NAME = N'supermercato_online', FILENAME = N'/var/opt/mssql/data/supermercato_online.mdf' , SIZE = 65536KB , FILEGROWTH = 65536KB )
+ LOG ON 
+( NAME = N'supermercato_online_log', FILENAME = N'/var/opt/mssql/data/supermercato_online_log.ldf' , SIZE = 65536KB , FILEGROWTH = 65536KB )
+ WITH LEDGER = OFF
+GO
+ALTER DATABASE [supermercato_online] SET COMPATIBILITY_LEVEL = 170
+GO
+ALTER DATABASE [supermercato_online] SET ANSI_NULL_DEFAULT OFF 
+GO
+ALTER DATABASE [supermercato_online] SET ANSI_NULLS OFF 
+GO
+ALTER DATABASE [supermercato_online] SET ANSI_PADDING OFF 
+GO
+ALTER DATABASE [supermercato_online] SET ANSI_WARNINGS OFF 
+GO
+ALTER DATABASE [supermercato_online] SET ARITHABORT OFF 
+GO
+ALTER DATABASE [supermercato_online] SET AUTO_CLOSE OFF 
+GO
+ALTER DATABASE [supermercato_online] SET AUTO_SHRINK OFF 
+GO
+ALTER DATABASE [supermercato_online] SET AUTO_CREATE_STATISTICS ON(INCREMENTAL = OFF)
+GO
+ALTER DATABASE [supermercato_online] SET AUTO_UPDATE_STATISTICS ON 
+GO
+ALTER DATABASE [supermercato_online] SET CURSOR_CLOSE_ON_COMMIT OFF 
+GO
+ALTER DATABASE [supermercato_online] SET CURSOR_DEFAULT  GLOBAL 
+GO
+ALTER DATABASE [supermercato_online] SET CONCAT_NULL_YIELDS_NULL OFF 
+GO
+ALTER DATABASE [supermercato_online] SET NUMERIC_ROUNDABORT OFF 
+GO
+ALTER DATABASE [supermercato_online] SET QUOTED_IDENTIFIER OFF 
+GO
+ALTER DATABASE [supermercato_online] SET RECURSIVE_TRIGGERS OFF 
+GO
+ALTER DATABASE [supermercato_online] SET  DISABLE_BROKER 
+GO
+ALTER DATABASE [supermercato_online] SET AUTO_UPDATE_STATISTICS_ASYNC OFF 
+GO
+ALTER DATABASE [supermercato_online] SET DATE_CORRELATION_OPTIMIZATION OFF 
+GO
+ALTER DATABASE [supermercato_online] SET PARAMETERIZATION SIMPLE 
+GO
+ALTER DATABASE [supermercato_online] SET READ_COMMITTED_SNAPSHOT OFF 
+GO
+ALTER DATABASE [supermercato_online] SET  READ_WRITE 
+GO
+ALTER DATABASE [supermercato_online] SET RECOVERY FULL 
+GO
+ALTER DATABASE [supermercato_online] SET  MULTI_USER 
+GO
+ALTER DATABASE [supermercato_online] SET PAGE_VERIFY CHECKSUM  
+GO
+ALTER DATABASE [supermercato_online] SET TARGET_RECOVERY_TIME = 60 SECONDS 
+GO
+ALTER DATABASE [supermercato_online] SET DELAYED_DURABILITY = DISABLED 
+GO
+ALTER DATABASE [supermercato_online] SET OPTIMIZED_LOCKING = OFF 
+GO
+ALTER DATABASE [supermercato_online] SET ACCELERATED_DATABASE_RECOVERY = OFF  
+GO
+USE [supermercato_online]
+GO
+IF NOT EXISTS (SELECT name FROM sys.filegroups WHERE is_default=1 AND name = N'PRIMARY') ALTER DATABASE [supermercato_online] MODIFY FILEGROUP [PRIMARY] DEFAULT
+GO
